@@ -75,12 +75,14 @@ return [
             'desc'          => 'The verses to display when the Gospel button is clicked.',
             'type'          => 'textarea',
             'default'       => 'Romans 3:10, 23; 6:23; 5:8; 10:9, 13; John 3:16; John 14:6; Acts 4:12; Ephesians 2:8, 9',
+            'rules'         => ['required', 'bibleReference'],
         ],
         'gospelButtonUrl' => [
             'label'         => 'Gospel Button URL',
             'desc'          => 'The URL to link to when the Gospel button is clicked.',
             'type'          => 'text',
             'default'       => null,
+            'rules'         => ['required'],
         ],
         'landingReference' => [
             'label'         => 'Landing Passage(s)',
