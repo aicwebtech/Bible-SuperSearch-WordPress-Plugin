@@ -497,6 +497,11 @@ abstract class OptionsAbstract
             return null;
         }
 
+        // Reject HTML / JS delimiters so the URL can't break out of an attribute or inline <script>
+        if(preg_match('/["\'<>`\\\\]/', $url)) {
+            return null;
+        }
+
         $parts = parse_url($url);
 
         if(!is_array($parts) || empty($parts['scheme']) || empty($parts['host'])) {
