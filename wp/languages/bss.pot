@@ -1,0 +1,159 @@
+# Copyright (C) 2021 Bible SuperSearch
+# This file is distributed under the same license as the Bible SuperSearch plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: Bible SuperSearch 4.3.3\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/biblesupersearch\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2021-02-27T10:13:50-05:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.4.0\n"
+"X-Domain: biblesupersearch\n"
+
+#. Plugin Name of the plugin
+#. Author of the plugin
+msgid "Bible SuperSearch"
+msgstr ""
+
+#. Plugin URI of the plugin
+msgid "https://biblesupersearch.com/downloads/"
+msgstr ""
+
+#. Description of the plugin
+msgid "Add powerful Bible tools to your website, including a Bible search engine, and a Bible download page.  Includes option to install our API on your server and run completely on your website."
+msgstr ""
+
+#. Author URI of the plugin
+msgid "https://www.biblesupersearch.com"
+msgstr ""
+
+#: wp/template.options.php:9
+msgid "Bible SuperSearch Options"
+msgstr ""
+
+#: wp/template.options.php:15
+msgid "Need Some Help?"
+msgstr ""
+
+#: wp/template.options.php:18
+msgid "Did you know you can get expert support for only $49 per year! %s today and get support from the developers who are building the Bible SuperSearch."
+msgstr ""
+
+#: wp/template.options.php:18
+msgid "Sign up"
+msgstr ""
+
+#: wp/template.options.php:22
+msgid "Free&nbsp;Support"
+msgstr ""
+
+#: wp/template.options.php:24
+msgid "Priority&nbsp;Support"
+msgstr ""
+
+#: wp/template.options.php:27
+msgid "We offer limited free support via WordPress.org"
+msgstr ""
+
+#: wp/template.options.php:34
+msgid "Frequently Asked Questions"
+msgstr ""
+
+#: wp/template.options.php:51
+msgid "Find out more in our %s"
+msgstr ""
+
+#: wp/template.options.php:51
+msgid "knowledge base"
+msgstr ""
+
+#: wp/template.options.php:58
+msgid "Lets Make It Even Better!"
+msgstr ""
+
+#: wp/template.options.php:61
+msgid "If you have ideas on how to make Bible SuperSearch or any of our products better, let us know!"
+msgstr ""
+
+#: wp/template.options.php:65
+msgid "Submit&nbsp;Your&nbsp;Idea"
+msgstr ""
+
+#: wp/templates/options_advanced.php:4
+msgid "Advanced Settings"
+msgstr ""
+
+#: wp/templates/options_advanced.php:5
+msgid "Do not change these unless you know what you're doing."
+msgstr ""
+
+#: wp/templates/options_advanced.php:7
+msgid "API URL"
+msgstr ""
+
+#: wp/templates/options_advanced.php:13
+msgid "Leave blank for default of %1$s."
+msgstr ""
+
+#: wp/templates/options_advanced.php:20
+msgid "Extra CSS"
+msgstr ""
+
+#: wp/templates/options_bible.php:3
+msgid "Bibles"
+msgstr ""
+
+#: wp/templates/options_bible.php:6
+msgid "Select Default Bible"
+msgstr ""
+
+#: wp/templates/options_bible.php:16
+msgid "Enabled Bibles"
+msgstr ""
+
+#: wp/templates/options_bible.php:53
+msgid "Bible List Grouping"
+msgstr ""
+
+#: wp/templates/options_general.php:3
+msgid "Installation"
+msgstr ""
+
+#: wp/templates/options_general.php:40
+msgid "General Settings"
+msgstr ""
+
+#: wp/templates/options_general.php:43
+msgid "Select Default Skin"
+msgstr ""
+
+#: wp/templates/options_general.php:66
+msgid "Auto-Hide Formatting Buttons"
+msgstr ""
+
+#: wp/templates/options_general.php:74
+#: wp/templates/options_style.php:13
+msgid "Override Styles"
+msgstr ""
+
+#: wp/templates/options_general.php:82
+#: wp/templates/options_style.php:21
+msgid "Advanced Search Toggle"
+msgstr ""
+
+#: wp/templates/options_general.php:90
+#: wp/templates/options_style.php:29
+msgid "Default Destination Page"
+msgstr ""
+
+#: wp/templates/options_style.php:3
+msgid "Appearance"
+msgstr ""
+
+#: wp/templates/options_style.php:6
+msgid "Form Background Color"
+msgstr ""
