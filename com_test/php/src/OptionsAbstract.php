@@ -256,7 +256,7 @@ abstract class OptionsAbstract
                         'role' => 'header',
                         // 'type' => 'subheader',
                     ],
-                    'header' => 'hh ' . $bible['lang'],
+                    'header' => $bible['lang'],
                 ];
             }
 
@@ -802,6 +802,37 @@ abstract class OptionsAbstract
         $this->statics_loading = FALSE;
         $this->statics = $result['results'];
         return $result['results'];
+    }
+
+    public function getStrongsDictionariesDefault() 
+    {
+        $statics = $this->getStatics();
+
+        if(!$statics || !isset($statics['volumes']['strongs'])) {
+            return [];
+        }
+
+        $strongs_dictionaries = $statics['volumes']['strongs'] ?? [];
+
+        // sort by language and prefix by language
+        uksort($strongs_dictionaries, function($a, $b) use ($strongs_dictionaries) {
+            $lang_a = $strongs_dictionaries[$a]['lang'] ?? '';
+            $lang_b = $strongs_dictionaries[$b]['lang'] ?? '';
+            return strcmp($lang_a, $lang_b);
+        });
+
+        foreach($strongs_dictionaries as $key => $dict) {
+            if(isset($dict['lang'])) {
+                $strongs_dictionaries[$key]['name'] = '(' . $dict['lang'] . ') ' . $dict['name'];
+            }
+        }
+
+        $strongs_dictionaries_default = [
+            '_bible' => ['name' => 'Bible Default'], 
+            '_language' => ['name' => 'Language Default']
+        ];
+
+        return $strongs_dictionaries_default + $strongs_dictionaries; 
     }
 
     public function apiRequirementsCheck() 

@@ -405,19 +405,19 @@ return [
         ],
 
         // Strongs / hover dialogs
-        'dialogs' => [
-            'label'         => 'Dialogs',
+        'strongs' => [
+            'label'         => 'Strong\'s Dictionaries',
             'type'          => 'section',
             'default'       => true,
             'section'       => 'features',
         ],
-        'hoverDelayThreshold' => [
-            'label'         => 'Strong\'s Hover Delay Threshold',
-            'desc'          => 'Time, in milliseconds, to wait after hovering before opening a hover dialog (ie Strongs)',
-            'type'          => 'integer',
-            'default'       => 500,
+        'strongsDictionaryDefault' => [
+            'label'         => 'Default Strong\'s Dictionary',
+            'desc'          => 'Select the default Strong\'s dictionary to use in the dialog.  Users can change this setting.',
+            'type'          => 'select',
+            'default'       => '_bible',
             'section'       => 'features',
-            'rules'        => ['required', 'positiveInteger'],
+            'items'         => 'getStrongsDictionariesDefault',
         ],
         'strongsOpenClick' => [
             'label'         => 'Strong\'s Dialog Open by Click',
@@ -431,12 +431,26 @@ return [
                 'always'    => 'Clicking link always opens dialog',
             ],
         ],
+        'hoverDelayThreshold' => [
+            'label'         => 'Strong\'s Hover Delay Threshold',
+            'desc'          => 'Time, in milliseconds, to wait after hovering before opening a hover dialog (ie Strongs)',
+            'type'          => 'integer',
+            'default'       => 500,
+            'section'       => 'features',
+            'rules'        => ['required', 'positiveInteger'],
+        ],
         'strongsDialogSearchLink' => [
             'label'         => 'Strong\'s Dialog Search Link',
             'sublabel'      => 'Show link to Strong\'s # Search in dialog.',
             'desc'          => 'When clicking the Strong\'s # opens the dialog instead of searching, ' .
                                 'should we show a button to access the original search by Strong\'s # link?',
             'type'          => 'checkbox',
+            'default'       => true,
+            'section'       => 'features',
+        ],
+        'dialogs' => [
+            'label'         => 'Dialogs',
+            'type'          => 'section',
             'default'       => true,
             'section'       => 'features',
         ],
