@@ -172,6 +172,7 @@ class Options extends OptionsAbstract
         $bootstrap->statics['bibles'] = $this->getBiblesForDisplay();
         $bootstrap->statics['languages'] =  $this->reformatItemsList( $this->getLanguages() );
         $bootstrap->statics['interfaces'] = $this->getInterfaces(); 
+        $bootstrap->statics['strongsDictionaries'] = $this->reformatItemsList( $this->getStrongsDictionariesDefault($statics) );
         $bootstrap->configHttpHeaders = new \stdclass;
         $bootstrap->configHttpHeaders->{'X-WP-Nonce'} = wp_create_nonce( 'wp_rest' );
         $bootstrap->configUrl = esc_url_raw( rest_url() ) . 'biblesupersearch/v1/config';

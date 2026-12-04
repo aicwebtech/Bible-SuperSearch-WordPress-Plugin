@@ -804,9 +804,15 @@ abstract class OptionsAbstract
         return $result['results'];
     }
 
-    public function getStrongsDictionariesDefault() 
+    /**
+     * Strong's dictionary list for the 'strongsDictionaryDefault' selector
+     * Not resolved during initOptions() (that would hit the API on every request);
+     * pass already-loaded statics where available.
+     * @param array|null $statics
+     */
+    public function getStrongsDictionariesDefault($statics = NULL) 
     {
-        $statics = $this->getStatics();
+        $statics = $statics ?? $this->getStatics();
 
         if(!$statics || !isset($statics['volumes']['strongs'])) {
             return [];

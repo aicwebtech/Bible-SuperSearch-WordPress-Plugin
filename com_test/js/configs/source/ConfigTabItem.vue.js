@@ -113,13 +113,6 @@ export default {
                 return true
             });
         },
-        defaultStrongsDictionaries() {
-            var list = this.bootstrap.statics.volumes.strongs.slice() || [];
-
-            
-
-            return list;
-        },
         enabledBibles() {
             var t = this;
 

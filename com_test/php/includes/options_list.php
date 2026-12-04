@@ -417,7 +417,7 @@ return [
             'type'          => 'select',
             'default'       => '_bible',
             'section'       => 'features',
-            'items'         => 'getStrongsDictionariesDefault',
+            'items'         => 'strongsDictionaries', // statics key, populated in the settings-page bootstrap
         ],
         'strongsOpenClick' => [
             'label'         => 'Strong\'s Dialog Open by Click',
