@@ -16,6 +16,9 @@ class Fixtures
             'version'   => '5.0.0',
             'timestamp' => 1700000000,
             'bibles'    => static::bibles(),
+            'volumes'   => [
+                'strongs' => static::strongsDictionaries(),
+            ],
         ];
     }
 
@@ -49,6 +52,38 @@ class Fixtures
             'lang_native'   => $lang_native,
             'rank'          => $rank,
             'year'          => $year,
+        ];
+    }
+
+    /**
+     * Strong's dictionaries in four languages, two of them English, deliberately
+     * stored out of language order - and the English pair out of name order - so
+     * sorting assertions mean something.
+     *
+     * @return array
+     */
+    public static function strongsDictionaries()
+    {
+        return [
+            'strong_fr' => static::strongsDictionary('strong_fr', 'Concordance Strong Francaise', 'French', 'fr'),
+            'strongs'   => static::strongsDictionary('strongs', 'Strong\'s Exhaustive Concordance', 'English', 'en'),
+            'strong_es' => static::strongsDictionary('strong_es', 'Diccionario Strong', 'Spanish', 'es'),
+            'strong_de' => static::strongsDictionary('strong_de', 'Strong Woerterbuch', 'German', 'de'),
+            'bdbt'      => static::strongsDictionary('bdbt', 'Brown-Driver-Briggs / Thayer', 'English', 'en'),
+        ];
+    }
+
+    /**
+     * @return array
+     */
+    public static function strongsDictionary($module, $name, $lang, $lang_short)
+    {
+        return [
+            'type'       => 'strongs',
+            'name'       => $name,
+            'module'     => $module,
+            'lang'       => $lang,
+            'lang_short' => $lang_short,
         ];
     }
 

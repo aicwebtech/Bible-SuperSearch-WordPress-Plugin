@@ -820,11 +820,17 @@ abstract class OptionsAbstract
 
         $strongs_dictionaries = $statics['volumes']['strongs'] ?? [];
 
-        // sort by language and prefix by language
+        // sort by language, then by name within a language, and prefix by language
         uksort($strongs_dictionaries, function($a, $b) use ($strongs_dictionaries) {
             $lang_a = $strongs_dictionaries[$a]['lang'] ?? '';
             $lang_b = $strongs_dictionaries[$b]['lang'] ?? '';
-            return strcmp($lang_a, $lang_b);
+            $cmp = strcmp($lang_a, $lang_b);
+
+            if($cmp !== 0) {
+                return $cmp;
+            }
+
+            return strcmp($strongs_dictionaries[$a]['name'] ?? '', $strongs_dictionaries[$b]['name'] ?? '');
         });
 
         foreach($strongs_dictionaries as $key => $dict) {
