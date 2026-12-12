@@ -3,7 +3,7 @@ Contributors: aicwebtech
 Tags: Bible search, Bible, Strong's numbers
 Donate link: https://www.biblesupersearch.com/downloads/
 Requires at least: 5.0
-Tested up to: 6.9
+Tested up to: 7.2
 Requires PHP: 7.3
 Stable tag: trunk
 License: GPLv3 or later
@@ -195,6 +195,28 @@ You will see "Listen" links on each verse or passage allowing you to listen to t
 1. Plugin Configs: Widgets
 
 == Changelog ==
+
+= 6.3.0
+* UPGRADE NOTE: Books not found in any of the selected Bibles are now hidden from book lists, autocomplete and navigation. To always show all books, uncheck "Exclude Unavailable Books."
+* UPGRADE NOTE: Links on verses and passages (Copy, Share, Context, etc.) now display as icons. To keep the text links, uncheck "Context Links as Icons."
+* Added cross references, with user settings for display and format (requires API support; disabled by default)
+* Added Strong's dictionary selection, with option to set the default dictionary (requires API support)
+* Added Verse List, for collecting verses while browsing and searching
+* Added optional Gospel button, showing Gospel verses or linking to another page
+* Added option for SEO-friendly share links. Pages opened from these links show the passage or search in the page title.
+* Added option to populate the Landing Passage(s) with Gospel verses
+* Added Luvale as a display language
+* API responses can now be cached by the browser. Check "Disable Cache" to prevent this.
+* Added keyboard access to formatting and dialog buttons
+* Added request field to the "Custom - User Friendly 2 with Book Selector" skin
+* Fixed references not working when typed with long dashes, or with book names containing hyphens
+* Fixed book names being treated as keyword searches in some cases
+* Fixed arrow keys changing the chapter while typing in a form field
+* Fixed current chapter link in navigation buttons showing the wrong book
+* Fixed context links scrolling to top of the page instead of the Bible text
+* Fixed duplicate headers in Verse as Passage display when using a single Bible
+* Fixed style conflicts with some WordPress themes
+* Fixed some security issues, including possible cross site scripting (XSS)
 
 = 6.2.2
 * Bugfix: Fixed non-existent default skin option
